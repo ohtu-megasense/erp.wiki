@@ -1,24 +1,24 @@
-## Vaatimukset:
+## Requirements:
 
-### Yleiset:
+### General:
 
-* Koodi on valmista ja toimii
-* Koodi on selkeää ja yhdenmukaista
-* Muuttujat ja funktiot/metodit nimetty järkevästi
-* Testit tehty ja menevät läpi
-* Koodi on tarvittaessa dokumentoitua (docstring)
-* Ainakin yksi ryhmän jäsen on arvioinut koodin
-* Muutokset mergetty development branchiin
+* The code is complete and functional
+* The code is clear and consistent
+* Variables and functions/methods are named logically
+* Tests are written and pass successfully
+* The code is documented when necessary (docstrings)
+* At least one team member has reviewed the code
+* Changes are merged into the development branch
 
-### Laatu:
+### Quality:
 
-* Ei bugeja
-* Kaikki toimii
-* Virheidenkäsittely kattavaa
-* Ei erroreita/varoituksia consolessa
+* No bugs
+* Everything works as expected
+* Comprehensive error handling
+* No errors/warnings in the console
 
-### Projektinhallinta:
+### Project Management:
 
-* Task päivitetty
-* Pull Request kuvaa hyvin tehdyn muutoksen
-* Commit-viestit ovat hyviä (imperatiivissa)
+* Task is updated
+* Pull Request clearly describes the implemented changes
+* Commit messages are well-written (in imperative form)
