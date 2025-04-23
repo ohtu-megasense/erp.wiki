@@ -21,12 +21,26 @@ The format is:
 
 ## Testing
 
-backend API and unit-tests:
+### Backend API and unit-tests:
 
 `docker compose exec backend npm run test-api`
 
 `docker compose exec backend npm run test-unit`
 
+### Playwright tests:
+in UI-mode:
+
+`cd playwright && npm run test-ui`
+
+in terminal-only:
+
+`cd playwright && npm run test`
+
+### Generating more playwright tests in UI-mode with ubuntu 22
+
+`docker run --rm --network=host -e DISPLAY=:0 -v /tmp/.X11-unix:/tmp/.X11-unix mcr.microsoft.com/playwright:v1.52.0-jammy npx -y playwright open --browser=firefox localhost:5173`
+
+**You have to substitute jammy with noble, if you are running ubuntu 24.**
 
 to run a single test-file:
 
